@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dileep P — Full-Stack Developer (MERN)</title>
+<meta name="description" content="Dileep P — final-year BCA student and MERN stack developer from Theni, Tamil Nadu.">
+<style>
+*{box-sizing:border-box;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+:root{--ink:#0f172a;--mut:#64748b;--acc:#2563eb;--bg:#f8fafc}
+body{background:var(--bg);color:var(--ink);line-height:1.6}
+nav{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid #e2e8f0;z-index:9}
+nav .in{max-width:1020px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
+nav b{font-size:19px}nav a{color:var(--mut);text-decoration:none;margin-left:18px;font-weight:600;font-size:14.5px}nav a:hover{color:var(--acc)}
+@media(max-width:620px){nav .links{display:none}}
+.wrap{max-width:1020px;margin:auto;padding:0 20px}
+.hero{padding:72px 0 48px}
+.avatar{width:92px;height:92px;border-radius:50%;background:linear-gradient(135deg,#2563eb,#7c3aed);color:#fff;display:grid;place-items:center;font-size:36px;font-weight:800;margin-bottom:22px}
+.hero h1{font-size:clamp(36px,6vw,58px);line-height:1.1}.hero h1 span{color:var(--acc)}
+.hero p{color:var(--mut);font-size:18px;max-width:680px;margin:16px 0 26px}
+.btn{display:inline-block;background:var(--acc);color:#fff;padding:13px 24px;border-radius:12px;text-decoration:none;font-weight:700;margin:0 10px 10px 0}
+.btn.alt{background:#fff;color:var(--ink);border:1.5px solid #e2e8f0}
+section{padding:42px 0}h2{font-size:29px;margin-bottom:20px}h2::after{content:'';display:block;width:52px;height:4px;background:var(--acc);border-radius:99px;margin-top:8px}
+.skills{display:flex;flex-wrap:wrap;gap:10px}.skill{background:#fff;border:1.5px solid #e2e8f0;padding:9px 16px;border-radius:99px;font-weight:600;font-size:14.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.proj{background:#fff;border:1.5px solid #e2e8f0;border-radius:18px;padding:22px;transition:.2s}.proj:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(15,23,42,.1)}
+.proj h3{margin-bottom:8px}.proj p{color:var(--mut);font-size:15px}
+.tags{margin:14px 0}.tag{background:#dbeafe;color:#1e40af;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;margin-right:6px}
+.proj a{color:var(--acc);font-weight:700;text-decoration:none;margin-right:16px}
+.exp{background:#fff;border:1.5px solid #e2e8f0;border-radius:18px;padding:24px}.exp p{color:var(--mut)}
+.contact{background:linear-gradient(135deg,#1e3a8a,#6d28d9);color:#fff;border-radius:22px;padding:38px;text-align:center}
+.contact p{opacity:.9;margin:10px 0 22px}.contact .btn{background:#fff;color:#1e3a8a}
+footer{text-align:center;color:var(--mut);padding:34px 20px;font-size:14px}
+</style></head><body>
+<nav><div class="in"><b>Dileep P</b><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></div></nav>
+<div class="wrap">
+<header class="hero"><div class="avatar">DP</div>
+<h1>Hi, I'm Dileep P 👋<br><span>Full-Stack Developer</span></h1>
+<p>Final-year BCA student at SSM College of Arts and Science, building web applications with the MERN stack — MongoDB, Express.js, React.js and Node.js — with a growing interest in AI/LLM applications. Based in Theni, Tamil Nadu.</p>
+<a class="btn" href="#projects">View my projects</a><a class="btn alt" href="https://github.com/Dileep37-git">GitHub</a><a class="btn alt" href="https://www.linkedin.com/in/dileep-p-45997b2a1">LinkedIn</a></header>
+
+<section id="about"><h2>About</h2><p style="color:var(--mut);max-width:760px">I completed a MERN stack internship at NoviTech R&amp;D, Coimbatore, where I built full-stack applications, designed database collections and connected user interfaces with APIs. I hold Oracle AI Foundations certifications and I learn by building — every project below is live and open on GitHub. I'm currently looking for remote internship opportunities where I can contribute and grow.</p></section>
+
+<section id="skills"><h2>Skills</h2><div class="skills">
+<span class="skill">JavaScript</span><span class="skill">React.js</span><span class="skill">Node.js</span><span class="skill">Express.js</span><span class="skill">MongoDB</span><span class="skill">HTML5</span><span class="skill">CSS3</span><span class="skill">REST APIs</span><span class="skill">SQL</span><span class="skill">Oracle Database</span><span class="skill">Git &amp; GitHub</span><span class="skill">Responsive UI</span><span class="skill">Oracle APEX</span>
+</div></section>
+
+<section id="projects"><h2>Projects</h2><div class="grid">
+<article class="proj"><h3>💼 Job Application Tracker</h3><p>Track internship applications through a stage pipeline with follow-up reminders, deadline tracking and analytics. I use it for my own job search.</p><div class="tags"><span class="tag">React</span><span class="tag">Analytics</span></div><a href="https://dileep37-git.github.io/job-application-tracker/">Live demo →</a><a href="https://github.com/Dileep37-git/job-application-tracker">GitHub</a></article>
+<article class="proj"><h3>🎓 Student Record App</h3><p>Full-stack CRUD app to create, store, update and retrieve student records, with search, filters and dashboard stats.</p><div class="tags"><span class="tag">React</span><span class="tag">Node</span><span class="tag">Express</span><span class="tag">MongoDB</span></div><a href="https://dileep37-git.github.io/student-record-app/">Live demo →</a><a href="https://github.com/Dileep37-git/student-record-app">GitHub</a></article>
+<article class="proj"><h3>✅ To-Do List App</h3><p>Interactive task manager with priorities, due dates, filters and a progress bar. Tasks persist with localStorage.</p><div class="tags"><span class="tag">React</span><span class="tag">localStorage</span></div><a href="https://dileep37-git.github.io/todo-list-app/">Live demo →</a><a href="https://github.com/Dileep37-git/todo-list-app">GitHub</a></article>
+<article class="proj"><h3>🤖 Mini Bob</h3><p>A friendly personal-assistant web app with quick actions, tasks and smart replies, built with React.</p><div class="tags"><span class="tag">React</span><span class="tag">Assistant</span></div><a href="https://dileep37-git.github.io/mini-bob/">Live demo →</a><a href="https://github.com/Dileep37-git/mini-bob">GitHub</a></article>
+<article class="proj"><h3>🏋️ FitStore</h3><p>Mobile-first fitness e-commerce storefront with product filters, cart and checkout flow.</p><div class="tags"><span class="tag">E-commerce</span><span class="tag">Cart</span></div><a href="https://dileep37-git.github.io/fitstore/">Live demo →</a><a href="https://github.com/Dileep37-git/fitstore">GitHub</a></article>
+<article class="proj"><h3>🛡️ Safe Reach</h3><p>Personal safety app concept with SOS alerts, emergency contacts, live location and a safe-journey monitor.</p><div class="tags"><span class="tag">Safety</span><span class="tag">Mobile-first</span></div><a href="https://github.com/Dileep37-git/safe-reach">GitHub</a></article>
+</div></section>
+
+<section id="experience"><h2>Experience &amp; Education</h2><div class="exp">
+<h3>NoviTech R&amp;D, Coimbatore — MERN Stack Intern</h3><p><b>Dec 2025 – Mar 2026</b> · Built full-stack web applications with MongoDB, Express.js, React.js and Node.js; designed database collections; worked across frontend, backend and UI/UX.</p>
+<hr style="border:0;border-top:1px solid #e2e8f0;margin:18px 0">
+<h3>SSM College of Arts and Science — BCA</h3><p><b>2024 – 2027</b> · Final-year Bachelor of Computer Applications student.</p>
+<hr style="border:0;border-top:1px solid #e2e8f0;margin:18px 0">
+<h3>Certifications</h3><p>Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate · Oracle AI Database Certified Foundations Associate · SEED-AI, Deakin University · JavaScript Essentials, Udemy · Responsive Web Design, NoviTech</p>
+</div></section>
+
+<section id="contact"><div class="contact"><h2 style="color:#fff">Let's work together</h2>
+<p>Open to remote internships and collaborations. The fastest way to reach me is email.</p>
+<a class="btn" href="mailto:pdileep2007@gmail.com">pdileep2007@gmail.com</a>
+<a class="btn" href="https://www.linkedin.com/in/dileep-p-45997b2a1">LinkedIn</a>
+<a class="btn" href="https://github.com/Dileep37-git">GitHub</a></div></section>
+</div>
+<footer>© <span id="yr"></span> Dileep P · Theni, Tamil Nadu · Built with HTML, CSS &amp; JavaScript</footer>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body></html>
